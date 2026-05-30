@@ -1,0 +1,600 @@
+[
+  {
+    "id": "28b36a11-2817-4b34-ae7a-207b62729ce4",
+    "username": "player",
+    "examId": "exam_35fc9ae5",
+    "answers": {
+      "1": 0
+    },
+    "score": 100,
+    "suspicionScore": 0,
+    "traces": [],
+    "submittedAt": "2026-05-07T14:26:41.575086"
+  },
+  {
+    "id": "4a392fe6-f4d6-45c4-b772-06a21b2944fa",
+    "username": "player",
+    "examId": "exam_eef3ea1e",
+    "answers": {
+      "1": 0
+    },
+    "score": 100,
+    "suspicionScore": 0,
+    "traces": [],
+    "submittedAt": "2026-05-07T14:34:52.783681"
+  },
+  {
+    "id": "abc39b3d-bed8-452e-a397-f04f8d61a60c",
+    "username": "player",
+    "examId": "exam_39888a6e",
+    "answers": {
+      "1": 0
+    },
+    "score": 100,
+    "suspicionScore": 0,
+    "traces": [],
+    "submittedAt": "2026-05-07T14:38:13.259213"
+  },
+  {
+    "id": "1e0b13b6-ffae-4423-a5d9-6640530ecb6a",
+    "username": "player",
+    "examId": "exam_39888a6e",
+    "answers": {
+      "1": 0
+    },
+    "score": 100,
+    "suspicionScore": 0,
+    "traces": [],
+    "submittedAt": "2026-05-07T14:38:21.557043"
+  },
+  {
+    "id": "9794a245-7e26-4814-8c49-c9a88e1b96cf",
+    "username": "player",
+    "examId": "exam_fdd3aab8",
+    "answers": {
+      "1": 0
+    },
+    "score": 100,
+    "suspicionScore": 0,
+    "traces": [],
+    "submittedAt": "2026-05-07T14:48:06.295721"
+  },
+  {
+    "id": "3d7f9ed9-07d3-4d0f-89c0-d423dfe9e274",
+    "username": "player",
+    "examId": "exam_43401a85",
+    "answers": {
+      "1": 0
+    },
+    "score": 100,
+    "suspicionScore": 0,
+    "traces": [],
+    "submittedAt": "2026-05-07T17:32:41.877822"
+  },
+  {
+    "id": "07e8f9bc-ceb8-44e2-920f-274f310a7e44",
+    "username": "student_222cb9",
+    "examId": "exam_c73b3fe0",
+    "answers": {
+      "1": 0,
+      "2": 0
+    },
+    "score": 50,
+    "suspicionScore": 0,
+    "traces": [],
+    "submittedAt": "2026-05-07T17:33:12.119847"
+  },
+  {
+    "id": "9ca0bc35-800e-4f0e-ac99-98691c82ccdd",
+    "username": "teststudent_unique",
+    "examId": "exam_c73b3fe0",
+    "answers": {
+      "1": 0,
+      "2": 0
+    },
+    "score": 50,
+    "suspicionScore": 15,
+    "traces": [
+      {
+        "event": "Rapid Clicking",
+        "reason": "10 clicks in 2 seconds. May indicate frustration or automated interaction.",
+        "scoreDelta": 7,
+        "level": "warning",
+        "timestamp": "2026-05-07T12:10:31.655Z",
+        "totalScore": 7
+      },
+      {
+        "event": "Inactivity Detected",
+        "reason": "Student inactive for 40 seconds. May indicate distraction or external activity.",
+        "scoreDelta": 8,
+        "level": "warning",
+        "timestamp": "2026-05-07T12:11:00.704Z",
+        "totalScore": 15
+      }
+    ],
+    "submittedAt": "2026-05-07T17:41:22.897823"
+  },
+  {
+    "id": "7008f2f0-fc4e-40d5-a45b-93e1b97b27ef",
+    "username": "teststudent_unique",
+    "examId": "exam_dd49af71",
+    "answers": {
+      "1": 2
+    },
+    "score": 0,
+    "suspicionScore": 0,
+    "traces": [],
+    "submittedAt": "2026-05-07T17:59:57.960892"
+  },
+  {
+    "id": "9f1bccc2-9a18-4c8c-b5c8-1970d1417bb0",
+    "username": "teststudent_unique",
+    "examId": "exam_dd49af71",
+    "answers": {
+      "1": 2
+    },
+    "score": 0,
+    "suspicionScore": 0,
+    "traces": [],
+    "submittedAt": "2026-05-07T18:00:02.959632"
+  },
+  {
+    "id": "8264c289-d5f2-4498-9a71-4a0ad86228a0",
+    "username": "teststudent_unique",
+    "examId": "exam_dd49af71",
+    "answers": {
+      "1": 2
+    },
+    "score": 0,
+    "suspicionScore": 0,
+    "traces": [],
+    "submittedAt": "2026-05-07T18:00:13.458725"
+  },
+  {
+    "id": "90d41c4f-3fc8-415c-b952-dc593e58c963",
+    "username": "teststudent_unique",
+    "examId": "exam_20341d15",
+    "answers": {
+      "1": 1
+    },
+    "score": 0,
+    "suspicionScore": 0,
+    "traces": [],
+    "submittedAt": "2026-05-07T18:00:18.210192"
+  },
+  {
+    "id": "ec516340-f294-4368-9e67-c4d443c9ea6a",
+    "username": "teststudent_unique",
+    "examId": "exam_20341d15",
+    "answers": {
+      "1": 0
+    },
+    "score": 100,
+    "suspicionScore": 0,
+    "traces": [],
+    "submittedAt": "2026-05-07T18:00:26.092715"
+  },
+  {
+    "id": "06a0283b-94a1-424f-be0a-21511e669636",
+    "username": "teststudent_unique",
+    "examId": "exam_43401a85",
+    "answers": {
+      "1": 1
+    },
+    "score": 0,
+    "suspicionScore": 0,
+    "traces": [],
+    "submittedAt": "2026-05-07T18:00:33.326230"
+  },
+  {
+    "id": "22d6b1aa-5234-424b-97b0-211310462a19",
+    "username": "teststudent_unique",
+    "examId": "exam_43401a85",
+    "answers": {
+      "1": 1
+    },
+    "score": 0,
+    "suspicionScore": 0,
+    "traces": [],
+    "submittedAt": "2026-05-07T18:00:40.976568"
+  },
+  {
+    "id": "4268c90a-de49-4160-ae08-06b9c346ead3",
+    "username": "teststudent_unique",
+    "examId": "exam_43401a85",
+    "answers": {
+      "1": 1
+    },
+    "score": 0,
+    "suspicionScore": 0,
+    "traces": [],
+    "submittedAt": "2026-05-07T18:00:47.059424"
+  },
+  {
+    "id": "ea77b5f7-8bec-4ef8-b0ba-5e98b7a9445a",
+    "username": "teststudent_unique",
+    "examId": "exam_01a13893",
+    "answers": {
+      "1": 0
+    },
+    "score": 100,
+    "suspicionScore": 0,
+    "traces": [],
+    "submittedAt": "2026-05-07T18:01:05.375916"
+  },
+  {
+    "id": "eb776c91-809d-49db-bd52-14b08cfa2655",
+    "username": "teststudent_unique",
+    "examId": "exam_35fc9ae5",
+    "answers": {
+      "1": 0
+    },
+    "score": 100,
+    "suspicionScore": 0,
+    "traces": [],
+    "submittedAt": "2026-05-07T18:02:54.776283"
+  },
+  {
+    "id": "7106199d-d764-4c8d-aaf1-dcc8b08caebe",
+    "username": "teststudent_unique",
+    "examId": "exam_eef3ea1e",
+    "answers": {
+      "1": 0
+    },
+    "score": 100,
+    "suspicionScore": 0,
+    "traces": [],
+    "submittedAt": "2026-05-07T18:04:49.592872"
+  },
+  {
+    "id": "8fe60ede-7cb9-46bd-97fe-1ccad1ae945c",
+    "username": "teststudent_unique",
+    "examId": "exam_08d72422",
+    "answers": {
+      "1": 0
+    },
+    "score": 100,
+    "suspicionScore": 0,
+    "traces": [],
+    "submittedAt": "2026-05-07T18:04:55.708102"
+  },
+  {
+    "id": "b6b0dac9-0e71-405b-91c1-a6dedfe343b2",
+    "username": "teststudent_unique",
+    "examId": "exam_77ac0ab8",
+    "answers": {
+      "1": 1
+    },
+    "score": 0,
+    "suspicionScore": 11,
+    "traces": [
+      {
+        "event": "Right Click Attempt",
+        "reason": "Student attempted to open context menu, possibly to copy content",
+        "scoreDelta": 5,
+        "level": "warning",
+        "timestamp": "2026-05-07T12:46:06.389Z",
+        "totalScore": 5
+      },
+      {
+        "event": "Keyboard Shortcut Blocked",
+        "reason": "Attempted Ctrl+c. Keyboard shortcuts are disabled during exam.",
+        "scoreDelta": 6,
+        "level": "warning",
+        "timestamp": "2026-05-07T12:46:06.400Z",
+        "totalScore": 11
+      }
+    ],
+    "submittedAt": "2026-05-07T18:16:19.287480"
+  },
+  {
+    "id": "70b0ef63-58da-4c86-9523-140341ae79ee",
+    "username": "player",
+    "examId": "exam_4dd10661",
+    "answers": {
+      "1": 0
+    },
+    "score": 100,
+    "suspicionScore": 0,
+    "traces": [],
+    "submittedAt": "2026-05-19T12:59:27.217229"
+  },
+  {
+    "id": "e6428977-10eb-4c69-b482-0bf7307f5ed1",
+    "username": "student_ebcb0c",
+    "examId": "exam_5af7107a",
+    "answers": {
+      "1": 0,
+      "2": 0
+    },
+    "score": 50,
+    "suspicionScore": 0,
+    "traces": [],
+    "submittedAt": "2026-05-19T12:59:29.642017"
+  },
+  {
+    "id": "a994dba1-0d81-498a-8f80-c4ee75186c2b",
+    "username": "student_test_e2e",
+    "examId": "exam_20341d15",
+    "answers": {
+      "1": 0
+    },
+    "score": 100,
+    "suspicionScore": 11,
+    "traces": [
+      {
+        "event": "Right Click Attempt",
+        "reason": "Student attempted to open context menu, possibly to copy content",
+        "scoreDelta": 5,
+        "level": "warning",
+        "timestamp": "2026-05-19T07:31:53.420Z",
+        "totalScore": 5
+      },
+      {
+        "event": "Keyboard Shortcut Blocked",
+        "reason": "Attempted Ctrl+c. Keyboard shortcuts are disabled during exam.",
+        "scoreDelta": 6,
+        "level": "warning",
+        "timestamp": "2026-05-19T07:32:05.276Z",
+        "totalScore": 11
+      }
+    ],
+    "submittedAt": "2026-05-19T13:02:17.538211"
+  },
+  {
+    "id": "977b9396-e68c-403a-aa43-d7f783a5dea7",
+    "username": "player",
+    "examId": "exam_d167487e",
+    "answers": {
+      "1": 0
+    },
+    "score": 100,
+    "suspicionScore": 0,
+    "traces": [],
+    "submittedAt": "2026-05-19T13:13:16.263674"
+  },
+  {
+    "id": "603d7a78-495c-433a-a005-0f62f55cd0ad",
+    "username": "student_717e25",
+    "examId": "exam_c1cfb440",
+    "answers": {
+      "1": 0,
+      "2": 0
+    },
+    "score": 50,
+    "suspicionScore": 0,
+    "traces": [],
+    "submittedAt": "2026-05-19T13:13:16.307851"
+  },
+  {
+    "id": "cc614938-2f94-4513-8378-95454d1d602f",
+    "username": "student_score_test",
+    "examId": "exam_20341d15",
+    "answers": {
+      "1": 0
+    },
+    "score": 100,
+    "suspicionScore": 0,
+    "traces": [],
+    "submittedAt": "2026-05-19T13:15:37.482191"
+  },
+  {
+    "id": "ff221077-5e78-4e8e-bf12-be06fbe16c65",
+    "username": "teststudent1",
+    "examId": "exam_dd49af71",
+    "answers": {
+      "1": 0
+    },
+    "score": 100,
+    "suspicionScore": 0,
+    "traces": [],
+    "submittedAt": "2026-05-19T14:10:01.151165"
+  },
+  {
+    "id": "c5bc0489-51e9-4978-9ef5-a21d560cf83e",
+    "username": "teststudent1",
+    "examId": "exam_35fc9ae5",
+    "answers": {
+      "1": 1
+    },
+    "score": 0,
+    "suspicionScore": 0,
+    "traces": [],
+    "submittedAt": "2026-05-19T14:11:10.701397"
+  },
+  {
+    "id": "6ad84f8b-bbfa-4c4f-b437-49b07908bd78",
+    "username": "testuser2",
+    "examId": "exam_20341d15",
+    "answers": {
+      "1": 0
+    },
+    "score": 100,
+    "suspicionScore": 15,
+    "traces": [
+      {
+        "event": "Fullscreen Exit",
+        "reason": "Student exited fullscreen mode. Possible attempt to access external material or other applications.",
+        "scoreDelta": 15,
+        "level": "danger",
+        "timestamp": "2026-05-19T09:00:12.301Z",
+        "totalScore": 15
+      }
+    ],
+    "submittedAt": "2026-05-19T14:30:21.076660"
+  },
+  {
+    "id": "94f106f8-1c61-4133-ab0d-9454f8ac8205",
+    "username": "abc@gmail.com",
+    "examId": "exam_dd49af71",
+    "answers": {
+      "1": 0
+    },
+    "score": 100,
+    "suspicionScore": 0,
+    "traces": [],
+    "submittedAt": "2026-05-19T14:44:58.123871"
+  },
+  {
+    "id": "9b158fc8-69f1-4a07-ae74-b55e0d0aa127",
+    "username": "abc@gmail.com",
+    "examId": "exam_20341d15",
+    "answers": {
+      "1": 0
+    },
+    "score": 100,
+    "suspicionScore": 27,
+    "traces": [
+      {
+        "event": "Fullscreen Exit",
+        "reason": "Student exited fullscreen mode. Possible attempt to access external material or other applications.",
+        "scoreDelta": 15,
+        "level": "danger",
+        "timestamp": "2026-05-19T09:15:05.741Z",
+        "totalScore": 15
+      },
+      {
+        "event": "Keyboard Shortcut Blocked",
+        "reason": "Attempted Ctrl+Tab. Keyboard shortcuts are disabled during exam.",
+        "scoreDelta": 6,
+        "level": "warning",
+        "timestamp": "2026-05-19T09:15:17.519Z",
+        "totalScore": 21
+      },
+      {
+        "event": "Keyboard Shortcut Blocked",
+        "reason": "Attempted Ctrl+Tab. Keyboard shortcuts are disabled during exam.",
+        "scoreDelta": 6,
+        "level": "warning",
+        "timestamp": "2026-05-19T09:15:18.383Z",
+        "totalScore": 27
+      }
+    ],
+    "submittedAt": "2026-05-19T14:45:25.257054"
+  },
+  {
+    "id": "0066182e-a1c7-4676-8649-452143bb6457",
+    "username": "abc@gmail.com",
+    "examId": "exam_35fc9ae5",
+    "answers": {
+      "1": 0
+    },
+    "score": 100,
+    "suspicionScore": 0,
+    "traces": [],
+    "submittedAt": "2026-05-19T14:45:40.273481"
+  },
+  {
+    "id": "6c3d7b9c-198b-4b58-98cc-fdf572db679c",
+    "username": "abc@gmail.com",
+    "examId": "exam_eef3ea1e",
+    "answers": {
+      "1": 0
+    },
+    "score": 100,
+    "suspicionScore": 0,
+    "traces": [],
+    "submittedAt": "2026-05-19T14:45:45.957885"
+  },
+  {
+    "id": "409dbe40-75d5-4246-ad0e-8a144212ec8f",
+    "username": "student_9989a1",
+    "examId": "exam_a07e4cc9",
+    "answers": {
+      "1": 0,
+      "2": 0
+    },
+    "score": 50,
+    "suspicionScore": 0,
+    "traces": [],
+    "submittedAt": "2026-05-20T14:30:02.361833"
+  },
+  {
+    "id": "509103d4-7328-4113-81a4-35ac0bf0165a",
+    "username": "student_7f8977",
+    "examId": "exam_2dbe5254",
+    "answers": {
+      "1": 0,
+      "2": 0
+    },
+    "score": 50,
+    "suspicionScore": 0,
+    "traces": [],
+    "submittedAt": "2026-05-20T14:30:19.935150"
+  },
+  {
+    "id": "d1ccccab-7e64-4146-93d2-de1a078e716f",
+    "username": "student_89e803",
+    "examId": "exam_d4eaed48",
+    "answers": {
+      "1": 0,
+      "2": 0
+    },
+    "score": 50,
+    "suspicionScore": 0,
+    "traces": [],
+    "submittedAt": "2026-05-20T14:30:22.396654"
+  },
+  {
+    "id": "37ca08ef-2984-446f-a66f-5ac02147302b",
+    "username": "student3@gmail.com",
+    "examId": "exam_dd49af71",
+    "answers": {
+      "1": 0
+    },
+    "score": 100,
+    "suspicionScore": 0,
+    "traces": [],
+    "submittedAt": "2026-05-20T14:36:42.833578"
+  },
+  {
+    "id": "fd7aa4cf-0e58-4b32-b8f4-6ff045fbb3cc",
+    "username": "student3@gmail.com",
+    "examId": "exam_20341d15",
+    "answers": {
+      "1": 0
+    },
+    "score": 100,
+    "suspicionScore": 15,
+    "traces": [
+      {
+        "event": "Fullscreen Exit",
+        "reason": "Student exited fullscreen mode. Possible attempt to access external material or other applications.",
+        "scoreDelta": 15,
+        "level": "danger",
+        "timestamp": "2026-05-20T09:07:28.689Z",
+        "totalScore": 15
+      }
+    ],
+    "submittedAt": "2026-05-20T14:37:35.218917"
+  },
+  {
+    "id": "819cbef6-8eeb-4618-9b4e-4ed38975b313",
+    "username": "student3@gmail.com",
+    "examId": "exam_35fc9ae5",
+    "answers": {
+      "1": 0
+    },
+    "score": 100,
+    "suspicionScore": 20,
+    "traces": [
+      {
+        "event": "Fullscreen Exit",
+        "reason": "Student exited fullscreen mode. Possible attempt to access external material or other applications.",
+        "scoreDelta": 15,
+        "level": "danger",
+        "timestamp": "2026-05-20T09:11:27.942Z",
+        "totalScore": 15
+      },
+      {
+        "event": "Tab Switch",
+        "reason": "Tab switch detected (count: 1). Student may be looking up answers.",
+        "scoreDelta": 5,
+        "level": "warning",
+        "timestamp": "2026-05-20T09:11:38.584Z",
+        "totalScore": 20
+      }
+    ],
+    "submittedAt": "2026-05-20T14:41:52.566515"
+  }
+]

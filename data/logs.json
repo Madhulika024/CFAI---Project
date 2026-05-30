@@ -1,0 +1,115 @@
+[
+  {
+    "id": "c4f20947-0915-4fb9-9abc-cc030fcc711e",
+    "username": "teststudent_unique",
+    "event": "Rapid Clicking",
+    "reason": "10 clicks in 2 seconds. May indicate frustration or automated interaction.",
+    "scoreDelta": 7,
+    "timestamp": "2026-05-07T17:40:31.658088"
+  },
+  {
+    "id": "35ea9547-6c37-4381-878e-37bc06cbb456",
+    "username": "teststudent_unique",
+    "event": "Inactivity Detected",
+    "reason": "Student inactive for 40 seconds. May indicate distraction or external activity.",
+    "scoreDelta": 8,
+    "timestamp": "2026-05-07T17:41:00.706148"
+  },
+  {
+    "id": "bf3187e0-77f3-43e5-b628-d073778268cc",
+    "type": "announcement",
+    "username": "admin",
+    "event": "Announcement",
+    "reason": "exam is delayed by 1 hour",
+    "scoreDelta": 0,
+    "timestamp": "2026-05-07T17:57:24.445420"
+  },
+  {
+    "id": "d46f3245-8752-48e6-a0d6-a2cecb15f6ed",
+    "username": "teststudent_unique",
+    "event": "Right Click Attempt",
+    "reason": "Student attempted to open context menu, possibly to copy content",
+    "scoreDelta": 5,
+    "timestamp": "2026-05-07T18:16:06.390918"
+  },
+  {
+    "id": "f5c73113-8637-4205-9fd9-4cb295700c30",
+    "username": "teststudent_unique",
+    "event": "Keyboard Shortcut Blocked",
+    "reason": "Attempted Ctrl+c. Keyboard shortcuts are disabled during exam.",
+    "scoreDelta": 6,
+    "timestamp": "2026-05-07T18:16:06.401605"
+  },
+  {
+    "id": "3d668928-244e-40dd-8a70-8c272f8eb251",
+    "username": "student_test_e2e",
+    "event": "Right Click Attempt",
+    "reason": "Student attempted to open context menu, possibly to copy content",
+    "scoreDelta": 5,
+    "timestamp": "2026-05-19T13:01:53.422747"
+  },
+  {
+    "id": "7e258c04-2732-45e0-87f7-a8c042856604",
+    "username": "student_test_e2e",
+    "event": "Keyboard Shortcut Blocked",
+    "reason": "Attempted Ctrl+c. Keyboard shortcuts are disabled during exam.",
+    "scoreDelta": 6,
+    "timestamp": "2026-05-19T13:02:05.278389"
+  },
+  {
+    "id": "e798a75d-2dfe-4399-80e1-629e523fd8aa",
+    "username": "testuser2",
+    "event": "Fullscreen Exit",
+    "reason": "Student exited fullscreen mode. Possible attempt to access external material or other applications.",
+    "scoreDelta": 15,
+    "timestamp": "2026-05-19T14:30:12.374578"
+  },
+  {
+    "id": "e8636657-6780-4d6a-97a6-41c446bac300",
+    "username": "abc@gmail.com",
+    "event": "Fullscreen Exit",
+    "reason": "Student exited fullscreen mode. Possible attempt to access external material or other applications.",
+    "scoreDelta": 15,
+    "timestamp": "2026-05-19T14:45:05.774952"
+  },
+  {
+    "id": "444b3335-b6b2-43cf-bfc7-9871812553a3",
+    "username": "abc@gmail.com",
+    "event": "Keyboard Shortcut Blocked",
+    "reason": "Attempted Ctrl+Tab. Keyboard shortcuts are disabled during exam.",
+    "scoreDelta": 6,
+    "timestamp": "2026-05-19T14:45:17.523247"
+  },
+  {
+    "id": "c4238e78-3134-450c-989e-1d8bcb45b431",
+    "username": "abc@gmail.com",
+    "event": "Keyboard Shortcut Blocked",
+    "reason": "Attempted Ctrl+Tab. Keyboard shortcuts are disabled during exam.",
+    "scoreDelta": 6,
+    "timestamp": "2026-05-19T14:45:18.387217"
+  },
+  {
+    "id": "4296af78-e522-43ee-95cc-64c8bcb8ea64",
+    "username": "student3@gmail.com",
+    "event": "Fullscreen Exit",
+    "reason": "Student exited fullscreen mode. Possible attempt to access external material or other applications.",
+    "scoreDelta": 15,
+    "timestamp": "2026-05-20T14:37:28.721274"
+  },
+  {
+    "id": "86d8aba7-43db-4f2d-a482-3a67a45a5bbc",
+    "username": "student3@gmail.com",
+    "event": "Fullscreen Exit",
+    "reason": "Student exited fullscreen mode. Possible attempt to access external material or other applications.",
+    "scoreDelta": 15,
+    "timestamp": "2026-05-20T14:41:27.974669"
+  },
+  {
+    "id": "d091f689-de05-4199-b63f-b2377963cfb5",
+    "username": "student3@gmail.com",
+    "event": "Tab Switch",
+    "reason": "Tab switch detected (count: 1). Student may be looking up answers.",
+    "scoreDelta": 5,
+    "timestamp": "2026-05-20T14:41:38.587790"
+  }
+]

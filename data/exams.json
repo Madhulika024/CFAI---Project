@@ -1,0 +1,412 @@
+[
+  {
+    "id": "exam_dd49af71",
+    "title": "Agent Test Exam",
+    "subject": "General Knowledge",
+    "duration": 6003600,
+    "totalQuestions": 1,
+    "status": "active",
+    "questions": [
+      {
+        "id": 1,
+        "text": "What is the capital of France?",
+        "options": [
+          "Paris",
+          "London",
+          "Berlin",
+          "Madrid"
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  {
+    "id": "exam_20341d15",
+    "title": "Agent Test Exam Fixed",
+    "subject": "Testing",
+    "duration": 600,
+    "totalQuestions": 1,
+    "status": "active",
+    "questions": [
+      {
+        "id": 1,
+        "text": "What color is the sky?",
+        "options": [
+          "Blue",
+          "Green",
+          "Red",
+          "Yellow"
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  {
+    "id": "exam_35fc9ae5",
+    "title": "Automated Test Exam",
+    "subject": "Automated Testing",
+    "duration": 600,
+    "totalQuestions": 1,
+    "status": "active",
+    "questions": [
+      {
+        "id": 1,
+        "text": "Is the server working?",
+        "options": [
+          "Yes",
+          "No"
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  {
+    "id": "exam_eef3ea1e",
+    "title": "Agent Browser Test",
+    "subject": "Testing",
+    "duration": 600,
+    "totalQuestions": 1,
+    "status": "active",
+    "questions": [
+      {
+        "id": 1,
+        "text": "What color is the sky?",
+        "options": [
+          "Blue",
+          "Green",
+          "Red",
+          "Yellow"
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  {
+    "id": "exam_01a13893",
+    "title": "Automated Test Exam",
+    "subject": "Testing",
+    "duration": 3600600,
+    "totalQuestions": 1,
+    "status": "active",
+    "questions": [
+      {
+        "id": 1,
+        "text": "Is this a test?",
+        "options": [
+          "Yes",
+          "No",
+          "Maybe",
+          "I don't know"
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  {
+    "id": "exam_08d72422",
+    "title": "Agent Test Exam",
+    "subject": "Testing",
+    "duration": 3600,
+    "totalQuestions": 1,
+    "status": "active",
+    "questions": [
+      {
+        "id": 1,
+        "text": "res",
+        "options": [
+          "fh",
+          "jtd",
+          "mg",
+          "ft"
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  {
+    "id": "exam_43401a85",
+    "title": "Automated Test Exam",
+    "subject": "Automated Testing",
+    "duration": 600,
+    "totalQuestions": 1,
+    "status": "active",
+    "questions": [
+      {
+        "id": 1,
+        "text": "Is the server working?",
+        "options": [
+          "Yes",
+          "No"
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  {
+    "id": "exam_c73b3fe0",
+    "title": "Dual Q Exam",
+    "subject": "CS",
+    "duration": 600,
+    "totalQuestions": 2,
+    "status": "active",
+    "questions": [
+      {
+        "id": 1,
+        "text": "Q1?",
+        "options": [
+          "A",
+          "B"
+        ],
+        "answer": 0
+      },
+      {
+        "id": 2,
+        "text": "Q2?",
+        "options": [
+          "X",
+          "Y"
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "id": "exam_77ac0ab8",
+    "title": "Reasoning Trace Test",
+    "subject": "Testing",
+    "duration": 3600,
+    "totalQuestions": 1,
+    "status": "active",
+    "questions": [
+      {
+        "id": 1,
+        "text": "Is this a test?",
+        "options": [
+          "Yes",
+          "No",
+          "Maybe",
+          "I don't know"
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  {
+    "id": "exam_4dd10661",
+    "title": "Automated Test Exam",
+    "subject": "Automated Testing",
+    "duration": 600,
+    "totalQuestions": 1,
+    "status": "active",
+    "questions": [
+      {
+        "id": 1,
+        "text": "Is the server working?",
+        "options": [
+          "Yes",
+          "No"
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  {
+    "id": "exam_5af7107a",
+    "title": "Dual Q Exam",
+    "subject": "CS",
+    "duration": 600,
+    "totalQuestions": 2,
+    "status": "active",
+    "questions": [
+      {
+        "id": 1,
+        "text": "Q1?",
+        "options": [
+          "A",
+          "B"
+        ],
+        "answer": 0
+      },
+      {
+        "id": 2,
+        "text": "Q2?",
+        "options": [
+          "X",
+          "Y"
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "id": "exam_ffe914c4",
+    "title": "E2E Final Exam",
+    "subject": "Testing",
+    "duration": 3600,
+    "totalQuestions": 1,
+    "status": "active",
+    "questions": [
+      {
+        "id": 1,
+        "text": "What is 2+2?",
+        "options": [
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "id": "exam_d167487e",
+    "title": "Automated Test Exam",
+    "subject": "Automated Testing",
+    "duration": 600,
+    "totalQuestions": 1,
+    "status": "active",
+    "questions": [
+      {
+        "id": 1,
+        "text": "Is the server working?",
+        "options": [
+          "Yes",
+          "No"
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  {
+    "id": "exam_c1cfb440",
+    "title": "Dual Q Exam",
+    "subject": "CS",
+    "duration": 600,
+    "totalQuestions": 2,
+    "status": "active",
+    "questions": [
+      {
+        "id": 1,
+        "text": "Q1?",
+        "options": [
+          "A",
+          "B"
+        ],
+        "answer": 0
+      },
+      {
+        "id": 2,
+        "text": "Q2?",
+        "options": [
+          "X",
+          "Y"
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "id": "exam_a45115f9",
+    "title": "Automated Test Exam",
+    "subject": "Automated Testing",
+    "duration": 600,
+    "totalQuestions": 1,
+    "status": "active",
+    "questions": [
+      {
+        "id": 1,
+        "text": "Is the server working?",
+        "options": [
+          "Yes",
+          "No"
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  {
+    "id": "exam_a07e4cc9",
+    "title": "Dual Q Exam",
+    "subject": "CS",
+    "duration": 600,
+    "totalQuestions": 2,
+    "status": "active",
+    "questions": [
+      {
+        "id": 1,
+        "text": "Q1?",
+        "options": [
+          "A",
+          "B"
+        ],
+        "answer": 0
+      },
+      {
+        "id": 2,
+        "text": "Q2?",
+        "options": [
+          "X",
+          "Y"
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "id": "exam_2dbe5254",
+    "title": "Dual Q Exam",
+    "subject": "CS",
+    "duration": 600,
+    "totalQuestions": 2,
+    "status": "active",
+    "questions": [
+      {
+        "id": 1,
+        "text": "Q1?",
+        "options": [
+          "A",
+          "B"
+        ],
+        "answer": 0
+      },
+      {
+        "id": 2,
+        "text": "Q2?",
+        "options": [
+          "X",
+          "Y"
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "id": "exam_d4eaed48",
+    "title": "Dual Q Exam",
+    "subject": "CS",
+    "duration": 600,
+    "totalQuestions": 2,
+    "status": "active",
+    "questions": [
+      {
+        "id": 1,
+        "text": "Q1?",
+        "options": [
+          "A",
+          "B"
+        ],
+        "answer": 0
+      },
+      {
+        "id": 2,
+        "text": "Q2?",
+        "options": [
+          "X",
+          "Y"
+        ],
+        "answer": 1
+      }
+    ]
+  }
+]
